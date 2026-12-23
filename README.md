@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile.svg" alt="kisu nitai banner con lluvia ASCII" width="100%" />
+  <img src="./animated-banner.svg" alt="kisu nitai banner con lluvia ASCII" width="100%" />
 </p>
 
 <p align="center">
