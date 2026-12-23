@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./profile.svg" alt="animated banner" width="100%" />
+  <img src="./animated-banner.svg" alt="animated banner" width="100%" />
 </p>
