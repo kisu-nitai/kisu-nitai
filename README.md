@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <img src="./rain.svg" alt="ASCII rain" width="640" />
+  <img src="./rain.svg" alt="ASCII rain" width="100%" />
 </p>
