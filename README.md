@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner-animated.webp" alt="animated banner" width="100%" />
+  <img src="./profile-banner-animated.gif" alt="animated banner" width="100%" />
 </p>
 
 <p align="center">
