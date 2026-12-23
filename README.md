@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="./profile-banner.png" alt="kisu nitai banner" width="100%" />
+  <img src="./profile-banner-animated.webp" alt="animated banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./rain.svg" alt="ASCII Rain" width="100%" />
+  <img src="./rain.svg" alt="ascii rain" width="100%" />
 </p>
