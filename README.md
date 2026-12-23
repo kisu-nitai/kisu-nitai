@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <img src="./rain.svg" alt="lluvia ASCII sobre una chica con paraguas y auriculares" width="100%" />
+  <img src="./rain.svg" alt="ASCII Rain" width="100%" />
 </p>
