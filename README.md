@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/kimikoniku"><img src="./badges/instagram.png" alt="Instagram" height="30" /></a>
-  <a href="https://open.spotify.com/user/lzmebqc40tx2p0t8fmz89tga4"><img src="./badges/spotify.png" alt="Spotify" height="30" /></a>
+  <a href="https://www.instagram.com/kimikoniku"><img src="./badges/instagram.png" alt="Instagram" height="20" /></a>
+  <a href="https://open.spotify.com/user/lzmebqc40tx2p0t8fmz89tga4"><img src="./badges/spotify.png" alt="Spotify" height="20" /></a>
   <a href="https://letterboxd.com/keiraki/"><img src="./badges/letterboxd.png" alt="Letterboxd" height="30" /></a>
-  <a href="https://x.com/kimikonikoo"><img src="./badges/twitter.png" alt="Twitter" height="30" /></a>
-  <a href="https://ar.pinterest.com/kimikoniko/"><img src="./badges/pinterest.png" alt="Pinterest" height="30" /></a>
+  <a href="https://x.com/kimikonikoo"><img src="./badges/twitter.png" alt="Twitter" height="20" /></a>
+  <a href="https://ar.pinterest.com/kimikoniko/"><img src="./badges/pinterest.png" alt="Pinterest" height="20" /></a>
 </p>
