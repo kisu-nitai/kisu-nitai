@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./Banner2.png" alt="kisu nitai banner" width="100%" />
+  <img src="./Banner.png" alt="kisu nitai banner" width="100%" />
 </p>
