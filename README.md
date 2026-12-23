@@ -6,6 +6,8 @@
 
 ---
 
+</div>
+
 <p align="center">
   <img src="./rain.svg" alt="ASCII rain" width="100%" />
 </p>
